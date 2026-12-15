@@ -4,7 +4,7 @@
 
 [Index](Home) · [Previous](02-Controls) · [Next](04-Presets)
 
-[0.8.0-dev · version notes](Home#versions-and-status)
+[0.8.1-dev · version notes](Home#versions-and-status)
 
 ## 3.1 load pocket fx
 
@@ -12,13 +12,13 @@ Get a versioned archive from the [repository](https://github.com/zentreq/pocket-
 
 ## 3.2 hear your input
 
-![Audio routing](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/95db066eed9693d763b721db086f7edea995e502/docs/wiki/assets/audio-routing.svg)
+![Audio routing](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/2b4cbce89e70cd9d38e893ee4d6d5640c55e8b69/docs/wiki/assets/audio-routing.svg)
 
 Set monitoring volume low. Select physical speaker/headphone output and audio input in the host, then start source playback. IN and OUT should move even when stopped. For Common on macOS, send Common to BlackHole 2ch and select BlackHole 2ch as browser input; browser output must go to speakers/headphones. If silent, K3 SETUP → F1 AUDIO → F1 INPUT requests input; F2 TEST plays a quiet output-only tone.
 
 ## 3.3 first rhythmic effect
 
-![Preset selection sequence](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/95db066eed9693d763b721db086f7edea995e502/docs/wiki/assets/bank.svg)
+![Preset selection sequence](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/2b4cbce89e70cd9d38e893ee4d6d5640c55e8b69/docs/wiki/assets/bank.svg)
 
 1. Press K2 BANK.
 2. Turn DATA one step from fresh INIT to GLITCH GRID.
@@ -26,7 +26,7 @@ Set monitoring volume low. Select physical speaker/headphone output and audio in
 4. Press PLAY.
 5. Turn B to reduce overall wet mix; K4 bypasses. STOP stops sequence, not monitoring.
 
-Browse another pattern while playing; it should not change audio until confirmed. This candidate applies immediately, not next-bar quantized.
+Browse another pattern while playing; it should not change audio until confirmed. While playing, the confirmed preset is queued for the next four-beat bar by default. NEXT identifies the queued preset. CLOCK offers LOAD NOW for immediate switching. Stop or use BANK F5 UNQUEUE to cancel the queue.
 
 ---
 

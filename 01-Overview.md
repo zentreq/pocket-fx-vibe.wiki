@@ -4,11 +4,11 @@
 
 [Index](Home) · [Next](02-Controls)
 
-[0.8.0-dev · version notes](Home#versions-and-status)
+[0.8.1-dev · version notes](Home#versions-and-status)
 
 ## 1.1 the box
 
-![Control surface schematic](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/95db066eed9693d763b721db086f7edea995e502/docs/wiki/assets/box.svg)
+![Control surface schematic](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/2b4cbce89e70cd9d38e893ee4d6d5640c55e8b69/docs/wiki/assets/box.svg)
 
 The display is 480 × 320. Six white F buttons correspond to the bottom captions; six pastel RGB K buttons select permanent areas or bypass. DATA turns and clicks; A, B and 1–4 rotate. VOLUME belongs to the host. The Box has no built-in pads or keyboard. The drawing is a simplified control map, not a measured hardware drawing.
 
@@ -18,7 +18,7 @@ Consult the [VIBE hardware guide](https://github.com/Vibe-FM-SDK/vibe-fm-sdk/blo
 
 ## 1.3 signal path
 
-![Signal flow](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/95db066eed9693d763b721db086f7edea995e502/docs/wiki/assets/signal-flow.svg)
+![Signal flow](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/2b4cbce89e70cd9d38e893ee4d6d5640c55e8b69/docs/wiki/assets/signal-flow.svg)
 
 Active lanes process the input. Individual lane mixes precede B master wet/dry; K4 bypasses the rack. Steps and manual triggers decide which lanes are active. INIT should pass dry audio before any button press. The five licensed Pendel additions precede the independently authored core rack. No freely reorderable or parallel mixer exists yet.
 

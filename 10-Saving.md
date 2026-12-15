@@ -4,13 +4,13 @@
 
 [Index](Home) · [Previous](09-Tempo-and-transport) · [Next](11-Connections)
 
-[0.8.0-dev · version notes](Home#versions-and-status)
+[0.8.1-dev · version notes](Home#versions-and-status)
 
 ## 10.1 patterns
 
-![Save workflow](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/95db066eed9693d763b721db086f7edea995e502/docs/wiki/assets/save.svg)
+![Save workflow](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/2b4cbce89e70cd9d38e893ee4d6d5640c55e8b69/docs/wiki/assets/save.svg)
 
-Stop, SHIFT+K2 SAVE. Turn DATA to USER 1–32, click DATA or F3 SAVE; click again if overwrite confirmation appears. RETURN leaves overlay. Snapshot includes length, lane settings, step pairs and assignments, not audio. K2 BANK recalls stored length.
+Stop (which cancels a queued next-bar recall), then SHIFT+K2 SAVE. Turn DATA to USER 1–32, click DATA or F3 SAVE; click again if overwrite confirmation appears. RETURN leaves overlay. Snapshot includes length, lane settings, step pairs and assignments, not audio. K2 BANK recalls stored length.
 
 ## 10.2 sounds
 

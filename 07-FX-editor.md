@@ -4,11 +4,13 @@
 
 [Index](Home) · [Previous](06-Sequencer) · [Next](08-Effects-reference)
 
-[0.8.0-dev · version notes](Home#versions-and-status)
+[0.8.1-dev · version notes](Home#versions-and-status)
 
 ## 7.1 parameters
 
-![Parameter banks](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/95db066eed9693d763b721db086f7edea995e502/docs/wiki/assets/editor.svg)
+![Complete FX editor display](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/2b4cbce89e70cd9d38e893ee4d6d5640c55e8b69/docs/wiki/assets/editor.svg)
+
+The full display includes sound, parameter-bank position, scope, preset identity, four values and six contextual actions.
 
 K5 FX opens the lane without auditioning. A chooses lane, 1–4 change four displayed bank values, F1/F2 previous/next bank. Hold SHIFT while turning 1–4 for fine state increments. B master mix; MIX/WET parameter lane mix.
 

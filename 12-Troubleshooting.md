@@ -4,11 +4,11 @@
 
 [Index](Home) · [Previous](11-Connections) · [Next](13-Architecture-0.8)
 
-[0.8.0-dev · version notes](Home#versions-and-status)
+[0.8.1-dev · version notes](Home#versions-and-status)
 
 ## 12.1 no audio
 
-![Audio diagnostic flow](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/95db066eed9693d763b721db086f7edea995e502/docs/wiki/assets/diagnostics.svg)
+![Audio diagnostic flow](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/2b4cbce89e70cd9d38e893ee4d6d5640c55e8b69/docs/wiki/assets/diagnostics.svg)
 
 | Status | Meaning |
 |---|---|
@@ -22,11 +22,11 @@ Keep volume low. K3 SETUP → F1 AUDIO → F2 TEST requests a quiet half-second 
 
 ## 12.2 dry only
 
-Check K4 bypass, B master wet, lane mix, enabled step and PLAY. Try LIVE trigger or FX F4 AUDIT. Loops/grains require input history; delays/reverb need time.
+Check K4 bypass, B master wet, lane mix, enabled step and PLAY. Try LIVE trigger or FX F4 AUDIT. If tails or holds remain, SHIFT+STOP returns to dry monitoring and resets DSP memory. Loops/grains require input history; delays/reverb need time.
 
 ## 12.3 wrong preset
 
-0.7.5 browser CI failed a recall assertion. Candidate changes snapshot handoff to address outstanding queued edits; actual browser regression must verify the correction. BANK shows highlighted vs active identity. Report exact version/group/name/actions if wrong. Do not mix 0.7 and 0.8 controls.
+0.7.5 browser CI failed a recall assertion. 0.8.0-dev passed the actual Chromium worklet regression. 0.8.1-dev adds the next-bar snapshot transaction; check the current CI evidence. If NEXT is shown, the previous preset is intentionally still active until the next bar. Use BANK F5 UNQUEUE to cancel. BANK shows highlighted vs active identity. Report exact version/group/name/actions if wrong. Do not mix 0.7 and 0.8 controls.
 
 ## 12.4 reporting
 

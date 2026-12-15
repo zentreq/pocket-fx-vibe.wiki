@@ -4,7 +4,7 @@
 
 [Index](Home) · [Previous](10-Saving) · [Next](12-Troubleshooting)
 
-[0.8.0-dev · version notes](Home#versions-and-status)
+[0.8.1-dev · version notes](Home#versions-and-status)
 
 ## 11.1 audio
 
@@ -27,7 +27,7 @@ Host controller mapping. Prior pinned SDK tests verified translated input and LE
 
 ## 11.4 M-VAVE SMC-PAD Pocket
 
-[Configured profile](https://github.com/zentreq/pocket-fx-vibe/blob/main/controllers/smc-pad-pocket-configured.json): channel 10, notes 36–51, 52/53 PLAY/STOP. Not verified factory mapping or device-specific LED protocol. Pair in host/OS. Multiple controller routing, MIDI learn, clock output and CV/pedal mapping remain future work.
+[Configured profile](https://github.com/zentreq/pocket-fx-vibe/blob/main/controllers/smc-pad-pocket-configured.json): channel 10, notes 36–51, 52/53 PLAY/STOP. Not verified factory mapping or device-specific LED protocol. Pair in host/OS. Multiple controller routing, MIDI learn, clock output and CV/pedal mapping remain future work. SHIFT+STOP resets internal DSP and incoming held-note state; this build generates no outgoing musical notes and does not broadcast an unsolicited MIDI all-notes-off.
 
 ---
 

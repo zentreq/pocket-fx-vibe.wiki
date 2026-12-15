@@ -6,7 +6,7 @@
 
 **Approved 0.8 target.** The migration candidate implements the basic map; chapters 1–12 describe current source. Full qualification remains pending.
 
-![Approved global map](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/95db066eed9693d763b721db086f7edea995e502/docs/wiki/assets/architecture.svg)
+![Approved global map](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/2b4cbce89e70cd9d38e893ee4d6d5640c55e8b69/docs/wiki/assets/architecture.svg)
 
 ## 13.1 permanent keys
 
@@ -23,7 +23,7 @@ A selects a lane; B controls master wet/dry; DATA alone navigates/commits; 1–4
 
 ## 13.2 workspaces and overlays
 
-LIVE integrates F1–3 assigned momentary triggers; F4 HOLD, F5 ASSIGN, F6 TAP. SEQ has LENGTH, TOOLS, PAINT, ERASE, MUTE, TAP. FX has BANK−, BANK+, ALL/STEP, AUDIT, SOUND, TAP. SETUP has AUDIO, CLOCK, MIDI, CTRL, CV/PED and SYSTEM. SHIFT captions reveal available secondary functions. BANK is always K2 → turn DATA → click. Browse without changing sound; immediate recall is implemented; next-bar recall, full panic and advanced tools remain pending.
+LIVE integrates F1–3 assigned momentary triggers; F4 HOLD, F5 ASSIGN, F6 TAP. SEQ has LENGTH, TOOLS, PAINT, ERASE, MUTE, TAP. FX has BANK−, BANK+, ALL/STEP, AUDIT, SOUND, TAP. SETUP has AUDIO, CLOCK, MIDI, CTRL, CV/PED and SYSTEM. SHIFT captions reveal available secondary functions. BANK is always K2 → turn DATA → click. Browse without changing sound; the 0.8.1-dev candidate implements next-bar recall, explicit cancellation, dry panic/reset and six basic sequence tools. Additional tools and qualification remain pending.
 
 ## 13.3 milestones
 
