@@ -8,7 +8,7 @@
 
 ## 10.1 patterns
 
-![Save workflow](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/2b4cbce89e70cd9d38e893ee4d6d5640c55e8b69/docs/wiki/assets/save.svg)
+![Save workflow](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/94bf8bb5aae97488f88edef477e5cc133f6780e3/docs/wiki/assets/save.svg)
 
 Stop (which cancels a queued next-bar recall), then SHIFT+K2 SAVE. Turn DATA to USER 1–32, click DATA or F3 SAVE; click again if overwrite confirmation appears. RETURN leaves overlay. Snapshot includes length, lane settings, step pairs and assignments, not audio. K2 BANK recalls stored length.
 

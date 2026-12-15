@@ -8,7 +8,7 @@
 
 ## 2.1 encoders
 
-![DATA navigation](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/2b4cbce89e70cd9d38e893ee4d6d5640c55e8b69/docs/wiki/assets/data.svg)
+![DATA navigation](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/94bf8bb5aae97488f88edef477e5cc133f6780e3/docs/wiki/assets/data.svg)
 
 | Control | Responsibility |
 |---|---|
@@ -22,7 +22,7 @@ LIVE/SEQ: 1/2 primary values, 3 lane mix, 4 local BPM. FX: current parameter ban
 
 ## 2.2 permanent K keys
 
-![Permanent K keys](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/2b4cbce89e70cd9d38e893ee4d6d5640c55e8b69/docs/wiki/assets/architecture.svg)
+![Permanent K keys](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/94bf8bb5aae97488f88edef477e5cc133f6780e3/docs/wiki/assets/architecture.svg)
 
 *Secondary functions marked with an asterisk are reserved.*
 

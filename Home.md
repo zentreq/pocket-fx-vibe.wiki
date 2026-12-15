@@ -2,7 +2,7 @@
 
 # pocket fx vibe — operation manual
 
-![Pocket FX VIBE manual cover](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/2b4cbce89e70cd9d38e893ee4d6d5640c55e8b69/docs/wiki/assets/cover.svg)
+![Pocket FX VIBE manual cover](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/94bf8bb5aae97488f88edef477e5cc133f6780e3/docs/wiki/assets/cover.svg)
 
 0.8.1-dev · operation guide · 15 December 2026
 
@@ -25,7 +25,7 @@ The physical VIBE Box is the reference. All instructions use its own buttons and
 - [05 / live performance](05-Live-performance)
   - 5.1 triggers · 5.2 assignment · 5.3 latch · 5.4 record
 - [06 / sequencer](06-Sequencer)
-  - 6.1 grid · 6.2 steps · 6.3 length · 6.4 paint and erase
+  - 6.1 grid · 6.2 steps · 6.3 length · 6.4 paint and erase · 6.5 pattern tools
 - [07 / effect editing](07-FX-editor)
   - 7.1 parameter banks · 7.2 ALL / STEP · 7.3 audition
 - [08 / effects reference](08-Effects-reference)
@@ -47,7 +47,7 @@ The physical VIBE Box is the reference. All instructions use its own buttons and
 
 | Version | Status |
 |---|---|
-| 0.8.1-dev | Development candidate; software qualification in progress |
+| 0.8.1-dev | Native and pinned SDK Chromium software qualification passed; physical qualification remains separate |
 | 0.8.0-dev | First integration passed native and Chromium CI |
 | 0.7.5-dev | Older native-tested candidate; browser preset recall regression |
 | 0.7.3-dev | Browser-qualified fallback; older controls |

@@ -12,7 +12,7 @@ A pattern contains enabled steps, lane settings, first two automated values per 
 
 K2 BANK opens an overlay on the current workspace. Turn DATA through entries; F1 CAT− / F2 CAT+ jump categories. Highlighted candidate is separate from active name. Click DATA or F3 LOAD to apply and close, RETURN cancels. A/B inactive inside browser. When stopped, recall is immediate. While running, the default is next-bar recall: the highlighted candidate becomes NEXT, while the active preset continues to play. At the next four-beat bar boundary, the audio thread commits the prepared snapshot, then the active identity and parameters update. BANK F5 UNQUEUE cancels a queued recall; RETURN only leaves the browser. STOP or local beat realignment also cancels the queue. CLOCK LOAD NOW selects immediate recall; LOAD NEXT BAR restores the default. One recall can be pending at a time; parameter/step/assignment edits and recording are unavailable while pending. Momentary holds, master wet, bypass and transport remain available. Committed recall clears latches/audition and sequence mute; held triggers retain release ownership.
 
-![Complete BANK display with LIVE behind the preset overlay](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/2b4cbce89e70cd9d38e893ee4d6d5640c55e8b69/docs/wiki/assets/bank.svg)
+![Complete BANK display with LIVE behind the preset overlay](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/94bf8bb5aae97488f88edef477e5cc133f6780e3/docs/wiki/assets/bank.svg)
 
 ## 4.2 groups
 

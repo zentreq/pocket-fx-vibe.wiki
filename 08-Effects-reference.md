@@ -8,7 +8,7 @@
 
 The 14 core engines are independently implemented for VIBE. Their control domains and factory sound names match the authored Pocket FX library; identical sound to the original hardware is not established. Five additional lanes use verified public Pendel DSP. All lanes have individual MIX/WET. The following descriptions explain the intended behavior, not a guarantee of reference-device equivalence.
 
-![Effect families](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/2b4cbce89e70cd9d38e893ee4d6d5640c55e8b69/docs/wiki/assets/effects.svg)
+![Effect families](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/94bf8bb5aae97488f88edef477e5cc133f6780e3/docs/wiki/assets/effects.svg)
 
 ## 8.1 time and motion
 

@@ -8,7 +8,7 @@
 
 ## 7.1 parameters
 
-![Complete FX editor display](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/2b4cbce89e70cd9d38e893ee4d6d5640c55e8b69/docs/wiki/assets/editor.svg)
+![Complete FX editor display](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/94bf8bb5aae97488f88edef477e5cc133f6780e3/docs/wiki/assets/editor.svg)
 
 The full display includes sound, parameter-bank position, scope, preset identity, four values and six contextual actions.
 
