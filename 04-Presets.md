@@ -4,7 +4,7 @@
 
 [Index](Home) · [Previous](03-Getting-started) · [Next](05-Live-performance)
 
-**Applies to 0.8.0-dev — migration candidate, qualification pending.** Immediate recall only; next-bar recall, full panic and advanced tools remain open. See [migration gates](https://github.com/zentreq/pocket-fx-vibe/blob/main/docs/MIGRATION-0.8.md).
+[0.8.0-dev · version notes](Home#versions-and-status)
 
 ## 4.1 multi-FX patterns
 
@@ -12,7 +12,7 @@ A pattern contains enabled steps, lane settings, first two automated values per 
 
 K2 BANK opens an overlay on the current workspace. Turn DATA through entries; F1 CAT− / F2 CAT+ jump categories. Highlighted candidate is separate from active name. Click DATA or F3 LOAD to apply and close, RETURN cancels. A/B inactive inside browser. Confirmed recall replaces preceding queued edits and clears latch/audition; momentary trigger releases retain their original lane. Recall is immediate, not next-bar quantized.
 
-![Preset overlay](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/789c7c5b3ff1f38efe69ba71c929e7ad4079487b/docs/wiki/assets/bank.svg)
+![Preset overlay](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/95db066eed9693d763b721db086f7edea995e502/docs/wiki/assets/bank.svg)
 
 ## 4.2 groups
 

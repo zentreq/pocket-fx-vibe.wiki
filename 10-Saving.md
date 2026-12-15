@@ -4,11 +4,11 @@
 
 [Index](Home) · [Previous](09-Tempo-and-transport) · [Next](11-Connections)
 
-**Applies to 0.8.0-dev — migration candidate, qualification pending.** Immediate recall only; next-bar recall, full panic and advanced tools remain open. See [migration gates](https://github.com/zentreq/pocket-fx-vibe/blob/main/docs/MIGRATION-0.8.md).
+[0.8.0-dev · version notes](Home#versions-and-status)
 
 ## 10.1 patterns
 
-![Save workflow](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/789c7c5b3ff1f38efe69ba71c929e7ad4079487b/docs/wiki/assets/save.svg)
+![Save workflow](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/95db066eed9693d763b721db086f7edea995e502/docs/wiki/assets/save.svg)
 
 Stop, SHIFT+K2 SAVE. Turn DATA to USER 1–32, click DATA or F3 SAVE; click again if overwrite confirmation appears. RETURN leaves overlay. Snapshot includes length, lane settings, step pairs and assignments, not audio. K2 BANK recalls stored length.
 

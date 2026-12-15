@@ -4,7 +4,7 @@
 
 [Index](Home) · [Previous](10-Saving) · [Next](12-Troubleshooting)
 
-**Applies to 0.8.0-dev — migration candidate, qualification pending.** Immediate recall only; next-bar recall, full panic and advanced tools remain open. See [migration gates](https://github.com/zentreq/pocket-fx-vibe/blob/main/docs/MIGRATION-0.8.md).
+[0.8.0-dev · version notes](Home#versions-and-status)
 
 ## 11.1 audio
 

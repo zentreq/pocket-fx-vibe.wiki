@@ -4,11 +4,11 @@
 
 [Index](Home) · [Previous](01-Overview) · [Next](03-Getting-started)
 
-**Applies to 0.8.0-dev — migration candidate, qualification pending.** Immediate recall only; next-bar recall, full panic and advanced tools remain open. See [migration gates](https://github.com/zentreq/pocket-fx-vibe/blob/main/docs/MIGRATION-0.8.md).
+[0.8.0-dev · version notes](Home#versions-and-status)
 
 ## 2.1 encoders
 
-![DATA navigation](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/789c7c5b3ff1f38efe69ba71c929e7ad4079487b/docs/wiki/assets/data.svg)
+![DATA navigation](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/95db066eed9693d763b721db086f7edea995e502/docs/wiki/assets/data.svg)
 
 | Control | Responsibility |
 |---|---|
@@ -22,7 +22,9 @@ LIVE/SEQ: 1/2 primary values, 3 lane mix, 4 local BPM. FX: current parameter ban
 
 ## 2.2 permanent K keys
 
-![Permanent K keys](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/789c7c5b3ff1f38efe69ba71c929e7ad4079487b/docs/wiki/assets/architecture.svg)
+![Permanent K keys](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/95db066eed9693d763b721db086f7edea995e502/docs/wiki/assets/architecture.svg)
+
+*Secondary functions marked with an asterisk are reserved.*
 
 | Key | Press | SHIFT |
 |---|---|---|

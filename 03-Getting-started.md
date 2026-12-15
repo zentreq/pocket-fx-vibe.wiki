@@ -4,7 +4,7 @@
 
 [Index](Home) · [Previous](02-Controls) · [Next](04-Presets)
 
-**Applies to 0.8.0-dev — migration candidate, qualification pending.** Immediate recall only; next-bar recall, full panic and advanced tools remain open. See [migration gates](https://github.com/zentreq/pocket-fx-vibe/blob/main/docs/MIGRATION-0.8.md).
+[0.8.0-dev · version notes](Home#versions-and-status)
 
 ## 3.1 load pocket fx
 
@@ -12,13 +12,13 @@ Get a versioned archive from the [repository](https://github.com/zentreq/pocket-
 
 ## 3.2 hear your input
 
-![Audio routing](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/789c7c5b3ff1f38efe69ba71c929e7ad4079487b/docs/wiki/assets/audio-routing.svg)
+![Audio routing](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/95db066eed9693d763b721db086f7edea995e502/docs/wiki/assets/audio-routing.svg)
 
 Set monitoring volume low. Select physical speaker/headphone output and audio input in the host, then start source playback. IN and OUT should move even when stopped. For Common on macOS, send Common to BlackHole 2ch and select BlackHole 2ch as browser input; browser output must go to speakers/headphones. If silent, K3 SETUP → F1 AUDIO → F1 INPUT requests input; F2 TEST plays a quiet output-only tone.
 
 ## 3.3 first rhythmic effect
 
-![Preset selection sequence](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/789c7c5b3ff1f38efe69ba71c929e7ad4079487b/docs/wiki/assets/bank.svg)
+![Preset selection sequence](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/95db066eed9693d763b721db086f7edea995e502/docs/wiki/assets/bank.svg)
 
 1. Press K2 BANK.
 2. Turn DATA one step from fresh INIT to GLITCH GRID.

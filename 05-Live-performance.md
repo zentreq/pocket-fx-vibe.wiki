@@ -4,11 +4,11 @@
 
 [Index](Home) · [Previous](04-Presets) · [Next](06-Sequencer)
 
-**Applies to 0.8.0-dev — migration candidate, qualification pending.** Immediate recall only; next-bar recall, full panic and advanced tools remain open. See [migration gates](https://github.com/zentreq/pocket-fx-vibe/blob/main/docs/MIGRATION-0.8.md).
+[0.8.0-dev · version notes](Home#versions-and-status)
 
 ## 5.1 direct LIVE triggers
 
-![Performance buttons](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/789c7c5b3ff1f38efe69ba71c929e7ad4079487b/docs/wiki/assets/triggers.svg)
+![Performance buttons](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/95db066eed9693d763b721db086f7edea995e502/docs/wiki/assets/triggers.svg)
 
 Press K1 LIVE. F1–3 show assigned effect names. Hold to trigger; release ends that manual hold. Multiple buttons may be held. A sequenced lane may remain active independently. LIVE shows three assignment panels, beat phase, active lanes, preset identity and four parameters.
 

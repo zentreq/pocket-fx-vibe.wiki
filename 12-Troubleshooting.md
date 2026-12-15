@@ -4,11 +4,11 @@
 
 [Index](Home) · [Previous](11-Connections) · [Next](13-Architecture-0.8)
 
-**Applies to 0.8.0-dev — migration candidate, qualification pending.** Immediate recall only; next-bar recall, full panic and advanced tools remain open. See [migration gates](https://github.com/zentreq/pocket-fx-vibe/blob/main/docs/MIGRATION-0.8.md).
+[0.8.0-dev · version notes](Home#versions-and-status)
 
 ## 12.1 no audio
 
-![Audio diagnostic flow](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/789c7c5b3ff1f38efe69ba71c929e7ad4079487b/docs/wiki/assets/diagnostics.svg)
+![Audio diagnostic flow](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/95db066eed9693d763b721db086f7edea995e502/docs/wiki/assets/diagnostics.svg)
 
 | Status | Meaning |
 |---|---|

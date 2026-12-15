@@ -4,7 +4,7 @@
 
 [Index](Home) · [Previous](08-Effects-reference) · [Next](10-Saving)
 
-**Applies to 0.8.0-dev — migration candidate, qualification pending.** Immediate recall only; next-bar recall, full panic and advanced tools remain open. See [migration gates](https://github.com/zentreq/pocket-fx-vibe/blob/main/docs/MIGRATION-0.8.md).
+[0.8.0-dev · version notes](Home#versions-and-status)
 
 ## 9.1 clock modes
 
@@ -16,7 +16,7 @@ F6 TAP in LIVE/SEQ/FX: tap twice or more; SHIFT+F6 toggles AUTO. Knob 4 adjusts 
 
 ## 9.3 align
 
-![Beat launch timing](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/789c7c5b3ff1f38efe69ba71c929e7ad4079487b/docs/wiki/assets/clock.svg)
+![Beat launch timing](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/95db066eed9693d763b721db086f7edea995e502/docs/wiki/assets/clock.svg)
 
 SHIFT+PLAY or CLOCK ALIGN BEAT starts bar 1 on next credible beat; ARM indicates waiting. ALIGN BAR attempts confident repeating four-beat accent, falling back to beat/manual launch. Not universal downbeat recognition.
 
