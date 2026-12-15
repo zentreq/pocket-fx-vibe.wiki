@@ -4,9 +4,9 @@
 
 [Index](Home) · [Previous](12-Troubleshooting) · [Next](Revision-history)
 
-**Preview only — approved 2026-12-15; not current operating instructions.** The current build is described in chapters 1–12. This chapter reserves controls for future versions.
+**Approved 0.8 target.** The migration candidate implements the basic map; chapters 1–12 describe current source. Full qualification remains pending.
 
-![Approved global map](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/703bc6a6e7cf77b24f0aaef8419a848a66714e1a/docs/wiki/assets/architecture.svg)
+![Approved global map](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/2d7a59df58b5d8a888c3f397a63665f22ab29837/docs/wiki/assets/architecture.svg)
 
 ## 13.1 permanent keys
 
@@ -19,11 +19,11 @@
 | K5 | FX | SOUNDS |
 | K6 | SEQ | SONG (1.3) |
 
-A selects a lane; B becomes master wet/dry; DATA alone navigates/commits; 1–4 edit visible values. Global REC records FX automation, STOP retains dry monitoring, RETURN closes overlays/returns LIVE. Unimplemented future actions remain inert. The SDK's SHIFT+DATA and host library shortcuts must be preserved.
+A selects a lane; B controls master wet/dry; DATA alone navigates/commits; 1–4 edit visible values. Global REC records FX automation, STOP retains dry monitoring, RETURN closes overlays/returns LIVE. Unimplemented future actions remain inert. The SDK's SHIFT+DATA and host library shortcuts must be preserved.
 
 ## 13.2 workspaces and overlays
 
-LIVE integrates F1–3 assigned momentary triggers; F4 HOLD, F5 ASSIGN, F6 TAP. SEQ has LENGTH, TOOLS, PAINT, ERASE, MUTE, TAP. FX has BANK−, BANK+, ALL/STEP, AUDIT, SOUND, TAP. SETUP has AUDIO, CLOCK, MIDI, CTRL, CV/PED and SYSTEM. SHIFT captions reveal available secondary functions. BANK is always K2 → turn DATA → click. Browse without changing sound; queued next-bar recall is planned, not delivered.
+LIVE integrates F1–3 assigned momentary triggers; F4 HOLD, F5 ASSIGN, F6 TAP. SEQ has LENGTH, TOOLS, PAINT, ERASE, MUTE, TAP. FX has BANK−, BANK+, ALL/STEP, AUDIT, SOUND, TAP. SETUP has AUDIO, CLOCK, MIDI, CTRL, CV/PED and SYSTEM. SHIFT captions reveal available secondary functions. BANK is always K2 → turn DATA → click. Browse without changing sound; immediate recall is implemented; next-bar recall, full panic and advanced tools remain pending.
 
 ## 13.3 milestones
 

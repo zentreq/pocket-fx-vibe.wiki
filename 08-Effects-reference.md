@@ -4,11 +4,11 @@
 
 [Index](Home) · [Previous](07-FX-editor) · [Next](09-Tempo-and-transport)
 
-**Applies to 0.7.5-dev.** Native candidate; browser preset recall regression remains open. On the physical Box, SDK-reserved SHIFT combinations require host verification. See [version 0.8 preview](13-Architecture-0.8) for the approved, not-yet-released mapping.
+**Applies to 0.8.0-dev — migration candidate, qualification pending.** Immediate recall only; next-bar recall, full panic and advanced tools remain open. See [migration gates](https://github.com/zentreq/pocket-fx-vibe/blob/main/docs/MIGRATION-0.8.md).
 
 The 14 core engines are independently implemented for VIBE. Their control domains and factory sound names match the authored Pocket FX library; identical sound to the original hardware is not established. Five additional lanes use verified public Pendel DSP. All lanes have individual MIX/WET. The following descriptions explain the intended behavior, not a guarantee of reference-device equivalence.
 
-![Effect families](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/703bc6a6e7cf77b24f0aaef8419a848a66714e1a/docs/wiki/assets/effects.svg)
+![Effect families](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/2d7a59df58b5d8a888c3f397a63665f22ab29837/docs/wiki/assets/effects.svg)
 
 ## 8.1 time and motion
 
