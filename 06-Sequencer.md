@@ -8,7 +8,7 @@
 
 ## 6.1 grid
 
-![Step grid legend](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/2d7a59df58b5d8a888c3f397a63665f22ab29837/docs/wiki/assets/grid.svg)
+![Step grid legend](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/789c7c5b3ff1f38efe69ba71c929e7ad4079487b/docs/wiki/assets/grid.svg)
 
 K6 SEQ opens the 16-step view of the current bar. A selects lane, DATA selects step, click toggles. Colored cells are enabled, outline is edit cursor, line is playhead. All 19 lanes scroll.
 

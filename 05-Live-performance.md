@@ -8,7 +8,7 @@
 
 ## 5.1 direct LIVE triggers
 
-![Performance buttons](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/2d7a59df58b5d8a888c3f397a63665f22ab29837/docs/wiki/assets/triggers.svg)
+![Performance buttons](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/789c7c5b3ff1f38efe69ba71c929e7ad4079487b/docs/wiki/assets/triggers.svg)
 
 Press K1 LIVE. F1–3 show assigned effect names. Hold to trigger; release ends that manual hold. Multiple buttons may be held. A sequenced lane may remain active independently. LIVE shows three assignment panels, beat phase, active lanes, preset identity and four parameters.
 

@@ -2,7 +2,7 @@
 
 # pocket fx vibe — operation manual
 
-![Pocket FX VIBE manual cover](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/2d7a59df58b5d8a888c3f397a63665f22ab29837/docs/wiki/assets/cover.svg)
+![Pocket FX VIBE manual cover](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/789c7c5b3ff1f38efe69ba71c929e7ad4079487b/docs/wiki/assets/cover.svg)
 
 **Manual revision 2026-12-15 · firmware 0.8.0-dev · migration candidate**
 

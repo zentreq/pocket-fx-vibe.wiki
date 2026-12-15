@@ -12,7 +12,7 @@ A pattern contains enabled steps, lane settings, first two automated values per 
 
 K2 BANK opens an overlay on the current workspace. Turn DATA through entries; F1 CAT− / F2 CAT+ jump categories. Highlighted candidate is separate from active name. Click DATA or F3 LOAD to apply and close, RETURN cancels. A/B inactive inside browser. Confirmed recall replaces preceding queued edits and clears latch/audition; momentary trigger releases retain their original lane. Recall is immediate, not next-bar quantized.
 
-![Preset overlay](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/2d7a59df58b5d8a888c3f397a63665f22ab29837/docs/wiki/assets/bank.svg)
+![Preset overlay](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/789c7c5b3ff1f38efe69ba71c929e7ad4079487b/docs/wiki/assets/bank.svg)
 
 ## 4.2 groups
 

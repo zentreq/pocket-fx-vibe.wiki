@@ -8,7 +8,7 @@
 
 ## 12.1 no audio
 
-![Audio diagnostic flow](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/2d7a59df58b5d8a888c3f397a63665f22ab29837/docs/wiki/assets/diagnostics.svg)
+![Audio diagnostic flow](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/789c7c5b3ff1f38efe69ba71c929e7ad4079487b/docs/wiki/assets/diagnostics.svg)
 
 | Status | Meaning |
 |---|---|

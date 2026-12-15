@@ -8,7 +8,7 @@
 
 ## 7.1 parameters
 
-![Parameter banks](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/2d7a59df58b5d8a888c3f397a63665f22ab29837/docs/wiki/assets/editor.svg)
+![Parameter banks](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/789c7c5b3ff1f38efe69ba71c929e7ad4079487b/docs/wiki/assets/editor.svg)
 
 K5 FX opens the lane without auditioning. A chooses lane, 1–4 change four displayed bank values, F1/F2 previous/next bank. Hold SHIFT while turning 1–4 for fine state increments. B master mix; MIX/WET parameter lane mix.
 

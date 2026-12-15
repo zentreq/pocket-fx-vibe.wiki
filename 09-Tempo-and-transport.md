@@ -16,7 +16,7 @@ F6 TAP in LIVE/SEQ/FX: tap twice or more; SHIFT+F6 toggles AUTO. Knob 4 adjusts 
 
 ## 9.3 align
 
-![Beat launch timing](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/2d7a59df58b5d8a888c3f397a63665f22ab29837/docs/wiki/assets/clock.svg)
+![Beat launch timing](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/789c7c5b3ff1f38efe69ba71c929e7ad4079487b/docs/wiki/assets/clock.svg)
 
 SHIFT+PLAY or CLOCK ALIGN BEAT starts bar 1 on next credible beat; ARM indicates waiting. ALIGN BAR attempts confident repeating four-beat accent, falling back to beat/manual launch. Not universal downbeat recognition.
 

@@ -6,7 +6,7 @@
 
 **Approved 0.8 target.** The migration candidate implements the basic map; chapters 1–12 describe current source. Full qualification remains pending.
 
-![Approved global map](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/2d7a59df58b5d8a888c3f397a63665f22ab29837/docs/wiki/assets/architecture.svg)
+![Approved global map](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/789c7c5b3ff1f38efe69ba71c929e7ad4079487b/docs/wiki/assets/architecture.svg)
 
 ## 13.1 permanent keys
 

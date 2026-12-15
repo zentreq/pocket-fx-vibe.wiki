@@ -8,7 +8,7 @@
 
 ## 2.1 encoders
 
-![DATA navigation](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/2d7a59df58b5d8a888c3f397a63665f22ab29837/docs/wiki/assets/data.svg)
+![DATA navigation](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/789c7c5b3ff1f38efe69ba71c929e7ad4079487b/docs/wiki/assets/data.svg)
 
 | Control | Responsibility |
 |---|---|
@@ -18,11 +18,11 @@
 | 1–4 | Four labeled values; SHIFT fine adjustment |
 | VOLUME | Host output level |
 
-LIVE/SEQ: 1/2 primary values, 3 lane mix, 4 local BPM. FX: current parameter bank. Menus suspend unrelated encoder edits.
+LIVE/SEQ: 1/2 primary values, 3 lane mix, 4 local BPM. FX: current parameter bank. Menus suspend unrelated encoder edits. Master wet is displayed in the common header.
 
 ## 2.2 permanent K keys
 
-![Permanent K keys](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/2d7a59df58b5d8a888c3f397a63665f22ab29837/docs/wiki/assets/architecture.svg)
+![Permanent K keys](https://raw.githubusercontent.com/zentreq/pocket-fx-vibe/789c7c5b3ff1f38efe69ba71c929e7ad4079487b/docs/wiki/assets/architecture.svg)
 
 | Key | Press | SHIFT |
 |---|---|---|
